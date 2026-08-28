@@ -1,3 +1,11 @@
+# Why I made this fork
+### [Dreaming-Codes](https://github.com/Dreaming-Codes/immich-cloud-media/) made this possible - THANK YOU! <br>
+There were a couple PR's pending - [PR#19](https://github.com/Dreaming-Codes/immich-cloud-media/pull/19), [PR#15](https://github.com/Dreaming-Codes/immich-cloud-media/pull/15) (this was included in #19), and [PR#18](https://github.com/Dreaming-Codes/immich-cloud-media/pull/18). <br>
+These PR's fixed issues that I was having, and it didn't seem like they were going to be merged anytime soon. <br>
+I'm not planning on doing any more work on this; I just wanted to implement the PR's from those who put the work into them :) <br>
+Feel free to use this branch with the merged PR's. <br>
+
+
 # Immich Cloud Photos
 
 An Android Cloud Media Provider that integrates your self-hosted [Immich](https://immich.app/) server with the system photo picker. Browse and select your Immich photos and videos directly from any app that uses Android's built-in photo picker.
